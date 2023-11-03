@@ -3,6 +3,6 @@
     <th><a href="home.md">Home</a></th>
     <th>Spreadsheet</th>
     <th><a href="DpenRefine.md">OpenRefine</a></th>
-    <th><a href="ReGex.md">REgEx</a></th>
+    <th><a href="ReGex.md">RegEx</a></th>
   </tr>
 <table>
